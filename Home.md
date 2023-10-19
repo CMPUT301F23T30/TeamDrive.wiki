@@ -1,4 +1,4 @@
-# Team members
+## Team members
 
 Steven Xu -> [StevenX27](https://github.com/StevenX27)
 

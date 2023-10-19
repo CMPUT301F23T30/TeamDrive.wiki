@@ -30,4 +30,6 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 [CRC Cards](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/CRC%20(10-16).png)
 
+[UI MockUp Design](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/UI%20Mockup%20Design.pdf)
+
 [Storyboard Sequences](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/StoryBoard_draft.png)

@@ -28,3 +28,4 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 [Product Backlog](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/Product%20backlog%20(10-17).docx)
 
+[CRC Cards](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/CRC%20(10-16).png)

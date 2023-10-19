@@ -1,4 +1,4 @@
-# Team members
+## Team members
 
 Steven Xu -> [StevenX27](https://github.com/StevenX27)
 
@@ -14,7 +14,7 @@ Xiangpeng Ji -> [xiangpen-1412](https://github.com/xiangpen-1412)
 
 ---
 
-# Project Description
+## Project Description
 
 You are to design and implement a simple, attractive, and easy-to-use Android application to satisfy the follow goals. Your design must be flexible enough to allow future developers to extend or migrate it.
 
@@ -24,7 +24,7 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 ---
 
-# Preparation (Part 2)
+## Preparation (Part 2)
 
 [Product Backlog](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/Product%20backlog%20(10-17).docx)
 

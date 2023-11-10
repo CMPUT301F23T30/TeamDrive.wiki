@@ -37,9 +37,8 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 ## half-way checkpoint (Part 3)
 
-[UI MockUp Design](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/UI%20Mockup%20Design.pdf)
 
-[Storyboard Sequences 2.0](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/StoryBoard%202.0.png)
+[Storyboard Sequences and UI design 2.0](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/StoryBoard%202.0.png)
 
 [UML diagram 1.0](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/UML_Class_Diagram%201.0.png)
 

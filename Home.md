@@ -49,3 +49,10 @@ To assist in making a household inventory (for purposes like insurance), we want
 ---
 
 ## Final Checkpoint (Part 4)
+[Storyboard Sequences and UI design 2.0 (need to be done)]()
+
+[UML diagram 2.0](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/UML_Class_Diagram%202.0.png)
+
+[sprint record Nov 20th to Dec 04th](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/Sprint%20record2.txt)
+
+[javadoc (need to be done)]()

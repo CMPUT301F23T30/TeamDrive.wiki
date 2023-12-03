@@ -45,3 +45,7 @@ To assist in making a household inventory (for purposes like insurance), we want
 [sprint record Oct 23th to Nov 10th](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/Sprint%20record.txt)
 
 [javadoc](https://github.com/CMPUT301F23T30/TeamDrive/tree/main/GroupProject/app/javadoc)
+
+---
+
+## Final Checkpoint (Part 4)

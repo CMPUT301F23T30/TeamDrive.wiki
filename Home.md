@@ -35,7 +35,7 @@ To assist in making a household inventory (for purposes like insurance), we want
 
 ---
 
-## half-way checkpoint (Part 3)
+## Half-way Checkpoint (Part 3)
 
 
 [Storyboard Sequences and UI design 2.0](https://github.com/CMPUT301F23T30/TeamDrive/blob/main/doc/StoryBoard%202.0.png)
